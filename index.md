@@ -1,76 +1,170 @@
-**Privacy Policy**
+# Privacy Policy
 
-This privacy policy applies to the OWL - Sleep Sounds & Relaxing (hereby referred to as "Application") for mobile devices that was created by JAYESH DABHI (hereby referred to as "Service Provider") as a Freemium service. This service is intended for use "AS IS".
+**Owl Sleep Sounds for iPhone, iPad and Android**
 
-**Information Collection and Use**
+Last updated: 30 December 2026
 
-The Application collects information when you download and use it. This information may include information such as
+This Privacy Policy explains what data the Owl Sleep Sounds app collects, why, who can see it, how long it is kept, and what you can do about it. The app may also appear as "Sleep Sounds" or "OWL - Sleep Sounds & Relaxing". This policy covers both the App Store version and the Google Play version.
 
-*   Your device's Internet Protocol address (e.g. IP address)
-*   The pages of the Application that you visit, the time and date of your visit, the time spent on those pages
-*   The time spent on the Application
-*   The operating system you use on your mobile device
+The app is made by **NBOW DEVELOPER**, Devbhumi Dwarka, Gujarat, India ("we", "us"). We decide how your data is used and we are responsible for it. For any privacy question, write to **nbowdeveloper@gmail.com**.
 
-we collect all logs and crashes for providing better experience. we user firebase auth which is not linked to your personal identity. we collect app activity ( which is Anonymous tracking). your personal data is not collected nor shared.
+## Short summary
 
+- You do not need an account. We do not ask for your name, phone number or password.
+- The app keeps a log of how it is used, such as the sounds you play and for how long. It is saved under a random id, not under your name.
+- We get your email address only if you type it in the feedback form or write to us.
+- The app shows no ads, and we do not sell your data.
+- We use Google's Firebase and Google Analytics to store data, understand use and find crashes.
+- Payments are handled by Apple or Google. We never see your card details.
+- You can ask us to delete your data at any time.
 
-The Application does not gather precise information about the location of your mobile device.
+## 1. Data we collect
 
-The Application collects your device's location, which helps the Service Provider determine your approximate geographical location and make use of in below ways:
+### Usage log
 
-*   Geolocation Services: The Service Provider utilizes location data to provide features such as personalized content, relevant recommendations, and location-based services.
-*   Analytics and Improvements: Aggregated and anonymized location data helps the Service Provider to analyze user behavior, identify trends, and improve the overall performance and functionality of the Application.
-*   Third-Party Services: Periodically, the Service Provider may transmit anonymized location data to external services. These services assist them in enhancing the Application and optimizing their offerings.
+When you use the app, it records:
 
-The Service Provider may use the information you provided to contact you from time to time to provide you with important information, required notices and marketing promotions.
+- the sounds you add, remove and play, how long you listen, and the last volume of each sound
+- the mixes you save and play, **including the name you give a mix** and how many sounds it has
+- your use of the sleep timer
+- when you open and leave the app, and how long it is open or playing
+- what you do on the Premium screen: opening it, sound previews, the plan you select, and the result of a purchase or a restore
+- actions in Settings, such as opening feedback or this policy
 
-For a better experience, while using the Application, the Service Provider may require you to provide us with certain personally identifiable information. The information that the Service Provider request will be retained by them and used as described in this privacy policy.
+While sounds play in the background, the app keeps this information on your phone and sends it the next time you open the app.
 
-**Third Party Access**
+Please do not put private information in the name of a mix.
 
-Only aggregated, anonymized data is periodically transmitted to external services to aid the Service Provider in improving the Application and their service. The Service Provider may share your information with third parties in the ways that are described in this privacy statement.
+### User record
 
-Please note that the Application utilizes third-party services that have their own Privacy Policy about handling data. Below are the links to the Privacy Policy of the third-party service providers used by the Application:
+Under the same random id we keep: phone or tablet model, system version, app version, language, time zone, first and last day of use, number of sessions, total listening time, and whether you have Premium, which plan, and since when.
 
-*   [Google Analytics for Firebase](https://firebase.google.com/support/privacy)
+### Random id
 
-The Service Provider may disclose User Provided and Automatically Collected Information:
+The app creates an anonymous sign-in with Firebase Authentication. This gives your installation a random user id. It holds no name, email or password.
 
-*   as required by law, such as to comply with a subpoena, or similar legal process;
-*   when they believe in good faith that disclosure is necessary to protect their rights, protect your safety or the safety of others, investigate fraud, or respond to a government request;
-*   with their trusted services providers who work on their behalf, do not have an independent use of the information we disclose to them, and have agreed to adhere to the rules set forth in this privacy statement.
+### Feedback and email
 
-**Opt-Out Rights**
+If you send feedback, we receive your message, your email address if you type one, your random id, your app version, and whether you use iPhone or Android. Because the message and the usage log have the same random id, they can be connected. If you write to us by email, we receive your email address and what you write.
 
-You can stop all collection of information by the Application easily by uninstalling it. You may use the standard uninstall processes as may be available as part of your mobile device or via the mobile application marketplace or network.
+### Purchases
 
-**Data Retention Policy**
+Apple or Google tells the app which Premium plan you have and whether it is active. We do not receive your card number, bank details or billing address.
 
-The Service Provider will retain User Provided data for as long as you use the Application and for a reasonable time thereafter. If you'd like them to delete User Provided Data that you have provided via the Application, please contact them at NBOWDEVELOPER@GMAIL.COM and they will respond in a reasonable time.
+### Data collected by Google's services in the app
 
-**Children**
+- **Google Analytics for Firebase** collects app events (such as first open, screens and purchases), device information, an app installation id, and your approximate location (such as country or city), which Google works out from your IP address. On Android it can also collect the **advertising ID** of the phone. On iPhone and iPad it can collect Apple's identifier for vendors. We also give it your random id.
+- **Firebase Crashlytics** collects crash reports: what went wrong in the app, device model, system version, app version, and an installation id.
+- **Firebase Authentication** receives your IP address and basic device information, which Google uses for security.
 
-The Service Provider does not use the Application to knowingly solicit data from or market to children under the age of 13.
+### What we do not collect
 
-The Application does not address anyone under the age of 13\. The Service Provider does not knowingly collect personally identifiable information from children under 13 years of age. In the case the Service Provider discover that a child under 13 has provided personal information, the Service Provider will immediately delete this from their servers. If you are a parent or guardian and you are aware that your child has provided us with personal information, please contact the Service Provider (NBOWDEVELOPER@GMAIL.COM) so that they will be able to take the necessary actions.
+The app does not collect your exact location, contacts, photos, microphone sound, camera images, or data from Apple Health or Health Connect. It does not record you while you sleep.
 
-**Security**
+## 2. Why we use the data
 
-The Service Provider is concerned about safeguarding the confidentiality of your information. The Service Provider provides physical, electronic, and procedural safeguards to protect information the Service Provider processes and maintains.
+| Why | Data used | Legal basis (EU and UK) |
+|---|---|---|
+| To run the app, unlock Premium and restore purchases | Plan status, random id | Contract with you |
+| To understand which sounds and features people use, and improve the app | Usage log, user record, Google Analytics | Our legitimate interest in improving the app |
+| To find and fix crashes and errors | Crash reports, device information | Our legitimate interest in a working app |
+| To read and answer your feedback | Message, email address, random id | Our legitimate interest in helping you |
+| To keep the service safe and follow the law | Only the data that is needed | Legitimate interest, or a legal duty |
 
-**Changes**
+We use your email address only to answer you. We do not send marketing emails.
 
-This Privacy Policy may be updated from time to time for any reason. The Service Provider will notify you of any changes to the Privacy Policy by updating this page with the new Privacy Policy. You are advised to consult this Privacy Policy regularly for any changes, as continued use is deemed approval of all changes.
+We do not make automated decisions that have a legal or similar effect on you.
 
-This privacy policy is effective as of 2025-12-08
+## 3. Who can see the data
 
-**Your Consent**
+- **Google** (Firebase and Google Analytics) stores and processes the data for us. See [Firebase privacy and security](https://firebase.google.com/support/privacy), [Google's Privacy Policy](https://policies.google.com/privacy) and [how Google uses data from apps that use its services](https://policies.google.com/technologies/partner-sites).
+- **Apple** (App Store) or **Google** (Google Play) handles downloads, payments, subscriptions, ratings and refunds under its own privacy policy: [Apple](https://www.apple.com/legal/privacy/), [Google](https://policies.google.com/privacy). On Android, Google Play also delivers the extra sound files.
+- **GitHub** hosts this web page, and it can log your IP address when you open the page. It does not receive data from the app.
+- **Authorities**, if the law requires it, or if it is needed to protect the rights or safety of people.
+- **A new owner**, if the app is sold or transferred. This policy will continue to protect your data, or you will be told about any change.
 
-By using the Application, you are consenting to the processing of your information as set forth in this Privacy Policy now and as amended by us.
+We do not sell your personal data, and we do not share it for advertising based on your activity in other apps or websites.
 
-**Contact Us**
+### Advertising in the future
 
-If you have any questions regarding privacy while using the Application, or have questions about the practices, please contact the Service Provider via email at NBOWDEVELOPER@GMAIL.COM.
+Today the app shows no ads, and our Firebase project is not linked to Google Ads. In the future we may link it, so that we can advertise the app and measure those ads. Google could then receive the advertising ID and app events such as first open or purchase. Before we do this, we will update this policy, and we will ask for your permission where the law, Apple or Google requires it.
 
-* * *
+## 4. How long we keep it
 
+| Data | How long |
+|---|---|
+| Usage log | 12 months from each session, then it is deleted automatically (this can take a few more days) |
+| User record, random id and feedback | Up to 12 months after you last use the app |
+| Emails that you send us | As long as we need them to help you |
+| Google Analytics data about single users | Not more than 14 months. Reports with totals only can be kept longer |
+| Crash reports | 90 days |
+| IP addresses logged at sign-in by Firebase | A few weeks |
+
+After data is deleted, Google can need up to 180 days to remove it from its backup systems. We can keep some data longer if the law requires it.
+
+## 5. Data on your phone
+
+Your saved mixes, settings and Premium status, and any part of the usage log that has not been sent yet, are kept on your phone. If you use iCloud or Google backup, Apple or Google may include app data in your backup. Deleting the app removes its data from the phone. On iPhone and iPad, the random id can stay in the device's secure storage (Keychain), so the app can use the same id if you install it again.
+
+## 6. Permissions
+
+**Android**
+
+- **Internet:** to load Premium prices, send feedback and save the usage log.
+- **Notifications:** to show the playback controls.
+- **Foreground service and wake lock:** to keep sounds playing when the screen is off.
+- **Billing:** to buy Premium on Google Play.
+- **Advertising ID:** used by Google Analytics, as explained above.
+
+**iPhone and iPad**
+
+- **Background audio:** to keep sounds playing when the screen is off.
+- The app does not ask for permission to track you, and it does not collect Apple's advertising identifier (IDFA).
+
+## 7. Your choices and rights
+
+**Delete your data, or get a copy.** The best way is inside the app: open **Settings > Feedback**, write "Delete my data" or "Send me my data", add your email address so that we can answer, and send it. Your message carries your random id, so we can find your data. Please do this **before** you remove the app.
+
+You can also write to **nbowdeveloper@gmail.com**. We have no name or account for you, so by email alone we may not be able to find your usage log.
+
+We answer within 30 days. It is free.
+
+**Stop the collection.** The usage log is part of the app, and there is no switch to turn it off. To stop all collection, remove the app from your phone.
+
+**Advertising ID on Android.** You can delete or reset it in your phone's settings, in the Google "Ads" section.
+
+**Your rights.** Depending on where you live, you can ask us to:
+
+- tell you what data we have, and give you a copy
+- correct data that is wrong
+- delete your data
+- limit how we use it, or stop using it for a purpose that you object to
+- move your data to another service
+
+You can also complain to the data protection authority of your country.
+
+**India.** You have the right to access, correct and erase your data, to name another person who can use these rights for you, and to have a complaint answered. Our contact for complaints is NBOW DEVELOPER, nbowdeveloper@gmail.com. If you are not happy with our answer, you can go to the Data Protection Board of India.
+
+**California and other US states.** You have the right to know, correct and delete your personal information. We do not sell it or share it for cross-context behavioral advertising, and we will not treat you differently for using your rights.
+
+## 8. Children
+
+The app is not made for children under 13, and we do not knowingly collect their data. If you are under 18, use the app only with the permission of a parent or guardian. If you think a child under 13 has given us data, write to us and we will delete it.
+
+## 9. Where the data is processed
+
+We are in India. Google processes data in the United States and in other countries where it has data centers. Privacy laws there can be different from the laws in your country. Google uses safeguards such as standard contractual clauses for transfers of personal data.
+
+## 10. Security
+
+Data is encrypted while it is sent to Google and while it is stored there. Only we, and Google as our provider, have access to it. No system is completely safe, so we cannot promise perfect security. If a data breach affects you, we will tell you and the authorities when the law requires it.
+
+## 11. Changes to this policy
+
+We may update this policy when the app or the law changes. The new version will be on this page with a new date. If a change is important, we will also tell you in the app or in the update notes.
+
+## 12. Contact
+
+**NBOW DEVELOPER**  
+Devbhumi Dwarka, Gujarat, India  
+Email: [nbowdeveloper@gmail.com](mailto:nbowdeveloper@gmail.com)
